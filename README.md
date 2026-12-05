@@ -252,6 +252,7 @@ We examine how studies evaluate graph quality, agents' use of evidence, financia
 | --- | --- |
 | Financial relation extraction (REFinD) | [Project and data](https://refind-re.github.io/) |
 | Financial disclosure graphs (FinReflectKG) | [Data](https://huggingface.co/datasets/domyn/FinReflectKG) |
+| Beneficial Ownership Data Standard (BODS v0.4) for ownership and control disclosures | [Data standard](https://standard.openownership.org/en/0.4.0/) · [UK register data](https://bods-data.openownership.org/source/uk_version_0_4/) |
 | Event-enhanced financial graphs (FinKario) | [Code](https://github.com/Jackson906E/FinKario) |
 | Financial graph evaluation (FinReflectKG–EvalBench) | [Data](https://huggingface.co/datasets/domyn/FinReflectKG-EvalBench) |
 | Financial asset recommendation (FAR-Trans) | [Data](https://researchdata.gla.ac.uk/1658/) · [Code](https://github.com/JavierSanzCruza/far-trans) |
@@ -267,6 +268,7 @@ We examine how studies evaluate graph quality, agents' use of evidence, financia
 - [**EDC**](https://github.com/clear-nus/edc) extracts triples from text and maps their relation labels to a common schema.
 - [**iText2KG**](https://github.com/AuvaLab/itext2kg) adds entities and relations to an existing knowledge graph as new documents arrive.
 - [**Graphiti**](https://github.com/getzep/graphiti) tracks when facts change so agents can query the graph as it stood at an earlier date.
+- [**OpenCheck**](https://github.com/StephenAbbott/opencheck) maps ownership and control claims from company registers to BODS v0.4 and exports a graph that identifies the source of each claim.
 - [**Reasoning on Graphs (RoG)**](https://github.com/RManLuo/reasoning-on-graphs) answers questions by planning and following paths through a knowledge graph.
 
 ## 📃 Citation
